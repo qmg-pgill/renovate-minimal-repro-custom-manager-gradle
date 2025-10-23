@@ -8,6 +8,7 @@
     {
       "description": "Disable java updates against default registry",
       "matchPackagePatterns": ["^org.testcontainers.*"],
+      "matchManagers": ["gradle"],
       "enabled": false
     }
   ],
